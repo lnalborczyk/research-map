@@ -1,5 +1,4 @@
 # Research map of Ladislas Nalborczyk.
-# Bibliography: CV, December 2026; author order corrected against published records where verified.
 # The abstract fields contain concise original paraphrases / topic descriptions, not verbatim abstracts.
 # Long consortium author lists are abbreviated as in the CV. Missing public URLs are omitted.
 # Keys are referenced by themes.yaml: change the two files together if you rename a key.
@@ -42,7 +41,7 @@ papers:
     title: "From clusters to curves: A model-based alternative to cluster-based permutation tests for the analysis of time-resolved data"
     handle: "From clusters to curves (neurogam)"
     authors: [Ladislas Nalborczyk, Paul-Christian Bürkner]
-    year: 2025 # First public preprint; updated title from the December 2026 CV.
+    year: 2026
     status: working
     venue: "bioRxiv (under review)"
     url: https://doi.org/10.1101/2025.08.29.672336
