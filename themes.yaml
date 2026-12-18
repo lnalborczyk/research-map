@@ -1,5 +1,4 @@
 # Companion to papers.yaml. Every paper belongs to exactly one home theme.
-# The categories are a proposed organization of the December 2026 publication record.
 # Related themes are placed next to each other around the map.
 layout: bubbles
 timeline: switch
