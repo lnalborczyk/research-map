@@ -4,9 +4,18 @@
 # Keys are referenced by themes.yaml: change the two files together if you rename a key.
 
 name: Ladislas Nalborczyk
-title: "Ladislas Nalborczyk's research map"
-intro: "Exploring the cognitive and neural mechanisms of inner speech, mental imagery and perception, and developing experimental and statistical methods to study the mind."
 
+title: "Ladislas Nalborczyk's research map"
+
+# intro: "Exploring the cognitive and neural mechanisms of inner speech, mental imagery and perception, and developing experimental and statistical methods to study the mind."
+
+intro: >-
+  How do we generate and experience thoughts in the absence of
+  external stimulation? Our research investigates the cognitive
+  and neural mechanisms underlying **inner speech** and **mental imagery**,
+  combining experimental psychology, cognitive
+  neuroscience, and computational modelling.
+  
 papers:
   # --- Preprints and manuscripts under review --------------------------------
   - key: nalborczyk2026doublepass
