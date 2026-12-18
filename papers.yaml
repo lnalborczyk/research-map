@@ -43,3 +43,430 @@ papers:
     handle: "From clusters to curves (neurogam)"
     authors: [Ladislas Nalborczyk, Paul-Christian Bürkner]
     year: 2025 # First public preprint; updated title from the December 2026 CV.
+    status: working
+    venue: "bioRxiv (under review)"
+    url: https://doi.org/10.1101/2025.08.29.672336
+    abstract: >
+      Conventional cluster-based permutation tests are not designed to establish when experimental effects begin or end.
+      Bayesian generalized additive multilevel models offer a model-based approach to time-resolved electrophysiological data,
+      estimating smooth effects and their uncertainty while accounting for hierarchical structure.
+      The work evaluates temporal localization and provides the open-source R package neurogam.
+
+  - key: nguyenconvergence
+    title: "Convergence between listeners in the categorization of speech sounds"
+    handle: "Listener convergence in speech categorization"
+    authors: [Noël Nguyen, Leonardo Lancia, Qingye Shen, Julien Diard, Ladislas Nalborczyk]
+    year: "under review"
+    status: working
+    venue: "Manuscript under review"
+    # No public manuscript link or abstract is listed in the CV.
+    abstract: >
+      Research on how listeners converge in their perception and categorization of speech sounds,
+      connecting phoneme identification, interindividual differences in perceptual categories, and
+      coordination between conversational partners.
+
+  - key: delemcorollary
+    title: "Does the corollary discharge provide the sensory content of inner speech? A preregistered direct replication and extension of Scott (2013)"
+    handle: "Corollary discharge and inner speech"
+    authors: [Maël Delem, Nina Stauffert, Noël Nguyen, Ursula Debarnot, Aymeric Guillot, Ladislas Nalborczyk]
+    year: "in-principle accepted"
+    status: working
+    venue: "Psychological Science (Stage 1 Registered Report)"
+    url: https://osf.io/preprints/psyarxiv/abps9
+    abstract: >
+      A preregistered replication and extension evaluates whether corollary discharge carries the sensory content of inner speech.
+      The study tests predictions linking covert speech, speech motor simulation and auditory perception.
+      The Stage 1 protocol has received in-principle acceptance; no completed experimental result is implied.
+
+  # --- Peer-reviewed journal publications ------------------------------------
+  - key: leclerc2026predictive
+    title: "Predictive biases in emotional perception: Differential influence of mood and affective primes in individuals with and without mood disorders"
+    handle: "Predictive biases in emotional perception"
+    authors: [Alexane Leclerc, Ladislas Nalborczyk, Louise Kauffmann, Yann Leprince, Josselin Houenou, Lucie Berkovitch, Pauline Favre]
+    year: 2026
+    status: published
+    venue: "Neuroscience of Consciousness"
+    url: https://doi.org/10.1093/nc/niag072
+    abstract: >
+      An emotional face categorization task examines how mood and masked or visible affective primes shape interpretation of ambiguous
+      expressions in healthy adults and individuals reporting mood disorders. Drift diffusion modeling separates effects of evidence
+      accumulation from prior response biases. The influence of affective cues differs across depression, bipolar disorder and controls,
+      consistent with differences in predictive processing under perceptual uncertainty.
+
+  - key: donde2025auditory
+    title: "Characterizing early auditory deficits in schizophrenia using drift-diffusion modeling"
+    handle: "Auditory deficits in schizophrenia"
+    authors: [Clément Dondé, Michael Pereira, Ladislas Nalborczyk, Paul Roux, Nathan Faivre, Jérôme Brunelin]
+    year: 2025
+    status: published
+    venue: "Schizophrenia Research"
+    url: https://doi.org/10.1016/j.schres.2025.07.024
+    abstract: >
+      A tone discrimination experiment combines Bayesian multilevel analysis and drift diffusion modeling to investigate
+      auditory perceptual decisions in schizophrenia. Compared with controls, patients show slower sensory evidence accumulation
+      and longer nondecision processes. Computational modeling helps distinguish deficits in sensory processing and decision-making
+      from shifts in response bias or caution.
+
+  - key: nalborczyk2025typing
+    title: "Motor inhibition prevents motor execution during typing imagery: Evidence from an action-mode switching paradigm"
+    handle: "Motor inhibition during typing imagery"
+    authors: [Ladislas Nalborczyk, F.-Xavier Alario, Marieke Longcamp]
+    year: 2025
+    status: published
+    venue: "Cognition"
+    url: https://doi.org/10.1016/j.cognition.2024.105997
+    abstract: >
+      How can motor imagery produce a sensory experience of action without triggering movement?
+      An action-mode switching experiment contrasts imagined and executed typing and examines sequential effects
+      through computational modeling. The findings support the contribution of motor inhibition in preventing overt
+      execution during motor imagery, with implications for the control of covert actions.
+
+  - key: nalborczyk2024inhibition
+    title: "Towards formal models of inhibitory mechanisms involved in motor imagery: A commentary on Bach et al. (2022)"
+    handle: "Formal models of motor inhibition"
+    authors: [Ladislas Nalborczyk, Marieke Longcamp, Thibault Gajdos, Mathieu Servant, F.-Xavier Alario]
+    year: 2024
+    status: published
+    venue: "Psychological Research"
+    url: https://doi.org/10.1007/s00426-023-01915-8
+    abstract: >
+      Competing theories explain the absence of overt movement during motor imagery through active motor suppression
+      or elevation of the motor execution threshold. A simplified computational model formalizes these proposed
+      inhibitory mechanisms, highlighting how quantitative predictions can help distinguish theories of motor imagery
+      and response inhibition.
+
+  - key: nalborczyk2023randomization
+    title: "When randomization hurts"
+    handle: "Randomization and time perception"
+    authors: [Ladislas Nalborczyk]
+    year: 2023
+    status: published
+    venue: "Nature Reviews Psychology (Journal Club)"
+    url: https://doi.org/10.1038/s44159-023-00155-2
+    abstract: >
+      This journal club discusses how randomization and sequential dependencies in timing experiments can contribute
+      to systematic biases in duration judgments, including the overestimation of brief intervals and underestimation
+      of long intervals. It highlights the importance of experimental design for explaining apparent properties
+      of subjective time perception.
+
+  - key: nalborczyk2023innerspeaking
+    title: "Distinct neural mechanisms support inner speaking and inner hearing"
+    handle: "Inner speaking versus inner hearing"
+    authors: [Ladislas Nalborczyk, Marieke Longcamp, Mireille Bonnard, Victor Serveau, Laure Spieser, F.-Xavier Alario]
+    year: 2023
+    status: published
+    venue: "Cortex"
+    url: https://doi.org/10.1016/j.cortex.2023.09.007
+    abstract: >
+      A registered report uses transcranial magnetic stimulation to distinguish the neural mechanisms of inner speaking
+      and inner hearing. It tests whether inner speaking recruits the speech motor system more strongly than inner hearing,
+      in line with online motor-to-sensory simulation versus memory-based reconstruction of speech percepts.
+      These results inform theories of the phenomenological diversity of inner speech.
+
+  - key: coretta2023flexibility
+    title: "Multidimensional signals and analytic flexibility: Estimating degrees of freedom in human speech analyses"
+    handle: "Analytic flexibility in speech research"
+    authors: [Stefano Coretta, Joseph V. Casillas, "…", Ladislas Nalborczyk, "…", Timo B. Roettger]
+    year: 2023
+    status: published
+    venue: "Advances in Methods and Practices in Psychological Science"
+    url: https://doi.org/10.1177/25152459231162567
+    abstract: >
+      This many-analysts registered report examines how different researchers operationalize and analyze the same
+      multidimensional speech signals. Choices about acoustic measurements, data processing and statistical modeling
+      create researcher degrees of freedom and variability in empirical conclusions. The project addresses analytical
+      flexibility, methodological transparency and reproducibility in speech science.
+
+  - key: hoogeveen2023religiosity
+    title: "A many-analysts approach to the relation between religiosity and well-being"
+    handle: "Many analysts: religiosity and well-being"
+    authors: [Suzanne Hoogeveen, Alexandra Sarafoglou, Balazs Aczel, Yonathan Aditya, Alexandra J. Alayan, "…", Ladislas Nalborczyk, "…", Eric-Jan Wagenmakers]
+    year: 2023
+    status: published
+    venue: "Religion, Brain & Behavior"
+    url: https://doi.org/10.1080/2153599X.2022.2070255
+    abstract: >
+      A large cross-cultural dataset is analyzed independently by 120 teams to evaluate the association of religiosity with
+      well-being and the role of cultural norms. Most analyses support a positive association, but operational definitions,
+      covariate selection and model choices vary. The study demonstrates the many-analysts strategy for assessing the robustness
+      of psychological findings under analytical flexibility.
+
+  - key: danna2022handwriting
+    title: "Interaction between orthographic and graphomotor constraints in learning to write"
+    handle: "Spelling and motor constraints in handwriting"
+    authors: [Jérémy Danna, Marieke Longcamp, Ladislas Nalborczyk, Jean-Luc Velay, C. Commengé, M. Jover]
+    year: 2022
+    status: published
+    venue: "Learning and Instruction"
+    url: https://doi.org/10.1016/j.learninstruc.2022.101622
+    abstract: >
+      Handwriting experiments with elementary school children examine how lexical frequency, graphemic complexity and the
+      difficulty of forming letters jointly influence written language production. The results indicate that spelling and
+      motor processes interact even in beginning writers, connecting the development of linguistic representations
+      with motor control and action execution.
+
+  - key: nalborczyk2022reanalysis
+    title: "Re-analysing the data from Moffatt et al. (2020): What can we learn from an under-powered absence of difference?"
+    handle: "Reanalysis of rumination and EMG"
+    authors: [Ladislas Nalborczyk]
+    year: 2022
+    status: published
+    venue: "Collabra: Psychology"
+    url: https://doi.org/10.1525/collabra.33059
+    abstract: >
+      This methodological reanalysis examines facial electromyography data comparing rumination and distraction after
+      stress induction. It discusses how low statistical power and Bayes factor interpretation affect conclusions about
+      whether peripheral speech muscle activity reflects inner experience. Absence of a significant difference should
+      not automatically be interpreted as evidence against motor simulation.
+
+  - key: nalborczyk2022covert
+    title: "The role of motor inhibition during covert speech production"
+    handle: "Motor inhibition in covert speech"
+    authors: [Ladislas Nalborczyk, Ursula Debarnot, Marieke Longcamp, Aymeric Guillot, F.-Xavier Alario]
+    year: 2022
+    status: published
+    venue: "Frontiers in Human Neuroscience"
+    url: https://doi.org/10.3389/fnhum.2022.804832
+    abstract: >
+      A theoretical perspective connects motor simulation, motor inhibition and inner speech. It considers how sensory
+      experiences of covert speech can arise from internal models for overt speech while motor execution is prevented,
+      and relates inhibitory control to the developmental internalization of speaking. Variation in motor involvement across
+      condensed and expanded forms of inner speech helps reconcile apparently conflicting neural findings.
+
+  - key: nalborczyk2022suppression
+    title: "Articulatory suppression effects on induced rumination"
+    handle: "Articulatory suppression and rumination"
+    authors: [Ladislas Nalborczyk, Marcela Perrone-Bertolotti, Céline Baeyens, Romain Grandchamp, Elsa Spinelli, Ernst H. W. Koster, Hélène Lœvenbruck]
+    year: 2022
+    status: published
+    venue: "Collabra: Psychology"
+    url: https://doi.org/10.1525/collabra.31051
+    abstract: >
+      This experiment tests whether engaging the speech motor apparatus specifically disrupts repetitive verbal thoughts.
+      Rumination is induced and compared after silent articulation or a finger-tapping control task.
+      Both activities reduce reported rumination, with limited evidence of a specific effect of articulatory suppression
+      and no clear dependence on the sensory modality of ruminative thoughts.
+
+  - key: geiger2021spillover
+    title: "More green than gray? Toward a sustainable overview of environmental spillover effects: A Bayesian meta-analysis"
+    handle: "Bayesian meta-analysis of environmental spillover"
+    authors: [S. J. Geiger, C. Brick, Ladislas Nalborczyk, A. Bosshard, N. B. Jostmann]
+    year: 2021
+    status: published
+    venue: "Journal of Environmental Psychology"
+    url: https://doi.org/10.1016/j.jenvp.2021.101694
+    abstract: >
+      A Bayesian meta-analysis evaluates whether interventions targeting sustainable behavior change other pro-environmental
+      intentions and actions. The evidence suggests little overall behavioral spillover, with some variation across intervention
+      characteristics. The work illustrates evidence synthesis, uncertainty quantification and standards for transparent,
+      reproducible research.
+
+  - key: lacroix2021frequency
+    title: "High spatial frequency filtered primes hastens happy faces categorization in autistic adults"
+    handle: "Spatial frequency and emotional face perception"
+    authors: [Adeline Lacroix, Ladislas Nalborczyk, Frédéric Dutheil, Klara Kovarski, Sylvie Chokron, Marta Garrido, Marie Gomot, Martial Mermillod]
+    year: 2021
+    status: published
+    venue: "Brain and Cognition"
+    url: https://doi.org/10.1016/j.bandc.2021.105811
+    abstract: >
+      An emotional Stroop task uses spatial frequency filtered primes to investigate predictive visual processing during
+      emotional face categorization in autistic and non-autistic adults. Fine spatial information facilitates categorization
+      in both groups, but its relative benefit for emotion categories differs. Drift diffusion modeling also identifies
+      differences in nondecision time, informing computational accounts of perceptual processing.
+
+  - key: rouy2021metacognition
+    title: "Systematic review and meta-analysis of metacognitive abilities in individuals with schizophrenia spectrum disorders"
+    handle: "Metacognitive abilities in schizophrenia"
+    authors: [Martin Rouy, Pauline Saliou, Ladislas Nalborczyk, Michael Pereira, Paul Roux, Nathan Faivre]
+    year: 2021
+    status: published
+    venue: "Neuroscience & Biobehavioral Reviews"
+    url: https://doi.org/10.1016/j.neubiorev.2021.03.017
+    abstract: >
+      This systematic review synthesizes evidence for metacognitive deficits in schizophrenia across cognitive domains.
+      Accounting for task performance substantially reduces estimates of impaired metacognition, and deficits vary by domain.
+      The meta-analysis emphasizes the need to distinguish confidence judgment accuracy from underlying first-order
+      perceptual or memory performance.
+
+  - key: beffarabret2021sequential
+    title: "A fully automated, transparent, reproducible, and blind protocol for sequential analyses"
+    handle: "Automated blind sequential analyses"
+    authors: [Brice Beffara Bret, Amélie Beffara Bret, Ladislas Nalborczyk]
+    year: 2021
+    status: published
+    venue: "Meta-Psychology"
+    url: https://doi.org/10.15626/MP.2018.869
+    abstract: >
+      This tutorial explains how to automate sequential statistical analyses while protecting data collection and analysis
+      from researcher expectancy effects. It uses open-source experiment software, R and the Open Science Framework
+      to implement transparent stopping rules and blinded workflows. Sequential testing can improve efficiency while
+      preserving reproducibility and research integrity.
+
+  - key: nalborczyk2021facial
+    title: "Dissociating facial electromyographic correlates of visual and verbal induced rumination"
+    handle: "Visual versus verbal rumination"
+    authors: [Ladislas Nalborczyk, Sonja Banjac, Céline Baeyens, Romain Grandchamp, Ernst H. W. Koster, Marcela Perrone-Bertolotti, Hélène Lœvenbruck]
+    year: 2021
+    status: published
+    venue: "International Journal of Psychophysiology"
+    url: https://doi.org/10.1016/j.ijpsycho.2020.10.009
+    abstract: >
+      Facial electromyography and relaxation manipulations test whether verbal rumination can be distinguished from visual
+      rumination through activity of the speech motor system. The two modalities could not be reliably separated by their
+      facial muscle activity, and orofacial relaxation did not selectively affect verbal rumination. The results motivate
+      consideration of highly condensed forms of inner speech.
+
+  - key: nalborczyk2020phonetic
+    title: "Can we decode phonetic features in inner speech using surface electromyography?"
+    handle: "Decoding phonetic features in inner speech"
+    authors: [Ladislas Nalborczyk, Romain Grandchamp, Ernst H. W. Koster, Marcela Perrone-Bertolotti, Hélène Lœvenbruck]
+    year: 2020
+    status: published
+    venue: "PLOS ONE"
+    url: https://doi.org/10.1371/journal.pone.0233282
+    abstract: >
+      This study investigates whether articulatory features of covert speech can be recovered from peripheral recordings
+      of facial muscle activity. Surface electromyography and statistical classification are used to probe phonetic
+      representations during inner speech, testing the motor simulation account and the feasibility of decoding
+      speech content from subtle motor signals.
+
+  - key: molto2020distance
+    title: "Action effects on visual perception of distances: A multilevel Bayesian meta-analysis"
+    handle: "Action constraints and distance perception"
+    authors: [Lisa Molto, Ladislas Nalborczyk, Richard Palluel-Germain, Nicolas Morgado]
+    year: 2020
+    status: published
+    venue: "Psychological Science"
+    url: https://doi.org/10.1177/0956797619900336
+    abstract: >
+      A multilevel Bayesian meta-analysis synthesizes experiments examining how effort, weight and tool use influence
+      visual distance judgments. The estimated action-constraint effect is small, and the data do not conclusively
+      distinguish changes in visual perception from experimental demand. The analysis offers guidance about effect
+      sizes, uncertainty and sample size planning.
+
+  - key: landy2020crowdsourcing
+    title: "Crowdsourcing hypothesis tests: Making transparent how design choices shape research results"
+    handle: "Crowdsourcing hypothesis tests"
+    authors: [Justin F. Landy, Miaolei Jia, Isabel L. Ding, Domenico Viganola, Warren Tierney, "…", Ladislas Nalborczyk, "…", Eric L. Uhlmann]
+    year: 2020
+    status: published
+    venue: "Psychological Bulletin"
+    url: https://doi.org/10.1037/bul0000220
+    abstract: >
+      Independent teams design experiments intended to test the same psychological hypotheses. The resulting estimates vary
+      substantially according to design and stimulus choices, sometimes leading to opposite conclusions. Crowdsourced
+      experimental designs and Bayesian evidence synthesis provide a way to assess the robustness of claims and quantify
+      uncertainty associated with researcher decisions.
+
+  - key: nalborczyk2019brms
+    title: "An introduction to Bayesian multilevel models using brms: A case study of gender effects on vowel variability in standard Indonesian"
+    handle: "Introduction to Bayesian multilevel models with brms"
+    authors: [Ladislas Nalborczyk, Cédric Batailler, Hélène Lœvenbruck, Anne Vilain, Paul-Christian Bürkner]
+    year: 2019
+    status: published
+    venue: "Journal of Speech, Language, and Hearing Research"
+    url: https://doi.org/10.1044/2018_JSLHR-S-18-0006
+    abstract: >
+      A practical tutorial introduces Bayesian multilevel modeling in R and brms using repeated acoustic measurements
+      of Indonesian vowels. First and second formant frequencies are modeled with hierarchical structure to estimate
+      speaker-level variation and gender effects. The tutorial covers prior distributions, model interpretation,
+      uncertainty and the benefits of Bayesian inference for speech science.
+
+  - key: nalborczyk2019literacy
+    title: "Pragmatism should not be a substitute for statistical literacy, a commentary on Albers, Kiers, and van Ravenzwaaij (2018)"
+    handle: "Statistical literacy: confidence versus credible intervals"
+    authors: [Ladislas Nalborczyk, Paul-Christian Bürkner, Donald R. Williams]
+    year: 2019
+    status: published
+    venue: "Collabra: Psychology"
+    url: https://doi.org/10.1525/collabra.197
+    abstract: >
+      Frequentist confidence intervals and Bayesian credible intervals may have similar numerical limits under particular
+      assumptions, but they support distinct inferential interpretations. The commentary illustrates why treating them
+      as interchangeable can be misleading in more complex models and advocates statistical literacy and parsimony
+      in reporting uncertainty.
+
+  - key: trafimow2018alpha
+    title: "Manipulating the alpha level cannot cure significance testing"
+    handle: "The limits of significance thresholds"
+    authors: [David Trafimow, Valentin Amrhein, Corson N. Areshenkoff, Carlos J. Barrera-Causil, Eric J. Beh, Yusuf K. Bilgiç, "…", Ladislas Nalborczyk, "…", F. Marmolejo-Ramos]
+    year: 2018
+    status: published
+    venue: "Frontiers in Psychology"
+    url: https://doi.org/10.3389/fpsyg.2018.00699
+    abstract: >
+      This collaborative methodological commentary critiques mechanical decisions from null hypothesis significance
+      testing and argues that changing the alpha threshold cannot address its underlying limitations.
+      It emphasizes study design, estimation, statistical uncertainty, replication and cumulative evidence
+      over reliance on arbitrary p-value cutoffs.
+
+  - key: nalborczyk2017orofacial
+    title: "Orofacial electromyographic correlates of induced verbal rumination"
+    handle: "Speech muscle activity during verbal rumination"
+    authors: [Ladislas Nalborczyk, Marcela Perrone-Bertolotti, Céline Baeyens, Romain Grandchamp, Mircea Polosan, Elsa Spinelli, Ernst H. W. Koster, Hélène Lœvenbruck]
+    year: 2017
+    status: published
+    venue: "Biological Psychology"
+    url: https://doi.org/10.1016/j.biopsycho.2017.04.013
+    abstract: >
+      Verbal rumination is investigated as a form of inner speech involving motor simulation. Facial electromyography
+      reveals increased lip and forehead muscle activity after rumination induction. Relaxation targeting the orofacial
+      musculature may reduce rumination. The study considers peripheral physiological markers of repetitive negative
+      thoughts and the role of the speech motor system.
+
+  # --- Published book chapters ------------------------------------------------
+  - key: loevenbruck2018innerlanguage
+    title: "A cognitive neuroscience view of inner language: To predict and to hear, see, feel"
+    handle: "Predictive control of inner language"
+    authors: [Hélène Lœvenbruck, Romain Grandchamp, Lucile Rapin, Ladislas Nalborczyk, Marion Dohen, Pascal Perrier, Monica Baciu, Marcela Perrone-Bertolotti]
+    year: 2018
+    status: published
+    venue: "Inner Speech: New Voices (Oxford University Press; book chapter)"
+    url: https://academic.oup.com/book/7794/chapter-abstract/152955380
+    abstract: >
+      This chapter reviews the cognitive neuroscience of inner language, focusing on deliberate expanded inner speech
+      and its abstract and embodied dimensions. A predictive control account links multisensory language goals,
+      motor simulation and sensory experience, treating inner language as an action-perception phenomenon that can
+      involve inner hearing, articulation or signing.
+
+  - key: loevenbruck2018incarnation
+    title: "Un cas d’incarnation linguistique: implication du système moteur orofacial dans les ruminations mentales"
+    handle: "Embodied language and rumination"
+    authors: [Hélène Lœvenbruck, Ladislas Nalborczyk, Marcela Perrone-Bertolotti, Céline Baeyens, Romain Grandchamp]
+    year: 2018
+    status: published
+    venue: "Recherches sur la philosophie et le langage (book chapter)"
+    # No verified direct public link found.
+    abstract: >
+      This French-language chapter examines embodiment in linguistic cognition, with particular attention to the contribution
+      of the orofacial motor system to mental rumination. It connects verbal rumination, inner speech, motor simulation
+      and physiological measures of speech muscle activity.
+
+  # --- Conference proceedings -------------------------------------------------
+  - key: manucci2026mcmcp
+    title: "Assessing the efficacy of Markov Chain Monte Carlo with People to estimate the mental representation of vowels"
+    handle: "Sampling mental representations of vowels"
+    authors: [Mauro Manucci, Ladislas Nalborczyk, Léo Varnet]
+    year: 2026
+    status: published
+    venue: "Forum Acusticum 2026 (conference proceedings)"
+    url: https://hal.science/hal-05679708
+    abstract: >
+      Reverse correlation can require many psychophysical trials to recover the distribution of acoustic features underlying
+      vowel categories. This work examines Markov Chain Monte Carlo with People and adaptive Metropolis-Hastings sampling
+      as an alternative way to estimate mental vowel representations in the space of first and second formant frequencies.
+      It addresses the efficiency of data-driven methods for studying speech perception.
+
+  - key: molto2018distance
+    title: "Action-specific effects on distance perception: A multilevel Bayesian meta-analysis"
+    handle: "Action and distance perception (conference abstract)"
+    authors: [Lisa Molto, Ladislas Nalborczyk, Richard Palluel-Germain, Nicolas Morgado]
+    year: 2018
+    status: published
+    venue: "Cognitive Processing (conference proceedings)"
+    url: https://doi.org/10.1007/s10339-018-0884-3
+    abstract: >
+      Preliminary conference report on a multilevel Bayesian meta-analysis of how action constraints affect visual distance
+      perception. The analysis considers motor abilities, effort and experimental demand as possible determinants of
+      distance judgments. This work was subsequently developed into the 2020 Psychological Science article.
