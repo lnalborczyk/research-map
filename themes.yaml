@@ -41,5 +41,37 @@ themes:
       - lacroix2021frequency
       - rouy2021metacognition
 
-  - name: Research methods
+- name: Research methods
     color: '#5f8a3a'
+    papers:
+      - nalborczyk2026doublepass
+      - nalborczyk2025clusters
+      - coretta2023flexibility
+      - hoogeveen2023religiosity
+      - geiger2021spillover
+      - beffarabret2021sequential
+      - landy2020crowdsourcing
+      - nalborczyk2019brms
+      - nalborczyk2019literacy
+      - trafimow2018alpha
+
+  - name: Speech & language
+    color: '#2f7f7a'
+    papers:
+      - nguyenconvergence
+      - manucci2026mcmcp
+      - danna2022handwriting
+
+# A few explicit links to preserve meaningful cross-theme relationships.
+add:
+  - [nalborczyk2023innerspeaking, delemcorollary, "Competing accounts of the sensory content of inner speech"]
+  - [nalborczyk2022covert, nalborczyk2024inhibition, "Formalizing motor inhibition during covert actions"]
+  - [nalborczyk2020phonetic, nalborczyk2017orofacial, "Speech motor involvement measured using facial electromyography"]
+  - [nalborczyk2025clusters, grasso2026durations, "Time-resolved EEG and Bayesian temporal modeling"]
+  - [nalborczyk2026doublepass, manucci2026mcmcp, "Data-driven measurement of mental representations in psychophysics"]
+  - [nalborczyk2019brms, manucci2026mcmcp, "Vowel formants and models of speech representations"]
+  - [nguyenconvergence, manucci2026mcmcp, "Speech sound categories and mental representations"]
+  - [nalborczyk2025typing, danna2022handwriting, "Control of written language actions"]
+
+# Common words that are not sufficiently informative for linking papers.
+ignore_words: [participant, participants, experiment, experiments, result, results, data, effect, effects]
