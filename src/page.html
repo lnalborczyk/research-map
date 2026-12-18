@@ -4,20 +4,80 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{title}}</title>
+
 <style>
-  body { margin: 0 auto; max-width: 1080px; padding: 24px 20px 40px; color: #3d4950;
-    font: 15px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
-  h1 { font-weight: 300; font-size: 30px; color: #0b4f6c; margin: 8px 0 4px; }
-  .intro { color: #636d73; margin: 0 0 18px; }
-  .intro strong { color: #3d4950; }
-  footer { margin-top: 36px; font-size: 13px; color: #8a9499; }
-  footer a { color: inherit; }
+  body {
+    margin: 0 auto;
+    max-width: 1080px;
+    padding: 40px 24px;
+    background: #ffffff;
+    color: #343b40;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont,
+          "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  h1 {
+    font-size: clamp(26px, 4vw, 34px);
+    font-weight: 500;
+    color: #0b4f6c;
+    margin: 0 0 14px;
+  }
+
+  .intro {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #4b5358;
+    text-align: center;
+  }
+
+  .intro strong {
+    font-weight: 600;
+    color: #0b4f6c;
+  }
+
+  footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 13px;
+    color: #737b80;
+  }
+
+  footer a {
+    color: #0b4f6c;
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
 </style>
 </head>
+
 <body>
-<h1>{{title}}</h1>
-{{intro}}
+
+<header>
+  <h1>{{title}}</h1>
+  {{intro}}
+</header>
+
 <script src="research-map.js"></script>
-<footer>Made with <a href="https://github.com/xuyiqing/research-map">research-map</a>.</footer>
+
+<footer>
+  Each dot represents a publication. Click on a dot
+  or research theme to explore its connections.
+  <br>
+  Made with
+  <a href="https://github.com/xuyiqing/research-map">
+    research-map
+  </a> by Yiqing Xu.
+</footer>
+
 </body>
 </html>
