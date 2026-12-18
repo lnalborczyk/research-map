@@ -41,7 +41,7 @@ themes:
       - lacroix2021frequency
       - rouy2021metacognition
 
-- name: Research methods
+  - name: Research methods
     color: '#5f8a3a'
     papers:
       - nalborczyk2026doublepass
